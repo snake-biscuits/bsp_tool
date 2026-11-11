@@ -4,7 +4,9 @@ __all__ = [
     "ion_storm", "loiste", "nexon", "outerlight", "raven", "respawn",
     "ritual", "strata", "troika", "utoplanet", "valve", "wild_tangent",
     "developers", "with_magic", "identify", "game_branch",
-    "quake_based", "source_based", "of_engine"]
+    "quake_based", "source_based",
+    "big_endian", "little_endian",
+    "of_engine"]
 
 from . import ace_team
 from . import arkane
